@@ -115,7 +115,7 @@ def create_gui():
                 "Console": 0.9,
                 "Creators": 0.85,
                 "Music Streaming": 0.75,
-                "Programmatic": 0.35,
+                "Programmatic": 0.5,
                 "Display": 0.6,
                 "Social": 0.6,
                 "Search": 0.7
